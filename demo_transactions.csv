@@ -1,0 +1,10 @@
+Type,Description / Source,Category,Amount_KSh,Date
+Income,HELB,Income,20000,2026-09-01
+Income,Allowance,Income,10000,2026-09-01
+Expense,Matatu fare,Transport,500,2026-09-02
+Expense,Groceries,Food,2000,2026-09-03
+Expense,Spotify subscription,Entertainment,300,2026-09-04
+Expense,Printing notes,Education,400,2026-09-05
+Expense,Safaricom data,Communication,500,2026-09-06
+Expense,Hospital medicine,Health,800,2026-09-07
+Expense,New clothes,Shopping,2500,2026-09-08
